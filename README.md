@@ -1,16 +1,32 @@
-## Hi there 👋
+# Vinayagasegaram Haripriyan
 
-<!--
-**Vinayagasegaram-Haripriyan/Vinayagasegaram-Haripriyan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Network Engineering | Cybersecurity
 
-Here are some ideas to get you started:
+I am a Higher Diploma student in Network Engineering and Cybersecurity at ICBT Campus, following a programme awarded by Cardiff Metropolitan University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am building my knowledge through academic learning and practical networking labs.
+
+## Areas of Interest
+- Computer Networking
+- Routing and Switching
+- Network Infrastructure
+- Network Security
+- Cybersecurity
+
+## Tools & Technologies
+- Cisco Packet Tracer
+- Wireshark
+- Linux
+- Git and GitHub
+
+## Current Learning
+- Networking Fundamentals
+- IP Addressing and Subnetting
+- LAN Design and Configuration
+- Network Troubleshooting
+
+## Career Goal
+To develop practical networking and cybersecurity skills, build real-world projects, and prepare for an internship in the IT industry.
+
+## Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/haripriyan-vinayagasegaram-063654209/)
